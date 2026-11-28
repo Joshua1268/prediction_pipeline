@@ -7,3 +7,5 @@ __pycache__/
 .idea/
 .vscode/
 *.log
+
+project_code_source.zip
